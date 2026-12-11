@@ -21,7 +21,7 @@ wgpu.workspace = true
 winit.workspace = true
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62.2", features = ["Gaming_Input"] }
+windows = { version = "0.101.0", features = ["Gaming_Input"] }
 
 [dev-dependencies]
 assert2.workspace = true

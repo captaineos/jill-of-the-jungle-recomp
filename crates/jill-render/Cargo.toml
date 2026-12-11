@@ -17,6 +17,6 @@ winit.workspace = true
 
 [dev-dependencies]
 # Validates present.wgsl in unit tests (same naga wgpu uses).
-naga = { version = "29", features = ["wgsl-in"] }
+naga = { version = "30", features = ["wgsl-in"] }
 # Drives a headless GPU device in the zoom compositor test.
 pollster.workspace = true
