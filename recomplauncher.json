@@ -1,0 +1,22 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Jill of the Jungle Recomp",
+  "repo": "captaineos/jill-of-the-jungle-recomp",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your Jill of the Jungle game folder (one episode or the whole trilogy)",
+      "role": "game",
+      "formats": [{ "type": "folder" }],
+      "check": { "file": "JILL.DMA" },
+      "help": "Pick the folder that holds JILL.DMA and JILL1.SHA, JILL2.SHA or JILL3.SHA, for example an installed trilogy or the GOG release."
+    }
+  ],
+  "start": {
+    "program": ["Jill of the Jungle Recomp.exe"],
+    "args": ["run", "--data-dir={input:game}", "--launcher"],
+    "env": { "JILL_STATE_DIR": "{data}/saves" }
+  },
+  "saves": ["{data}/saves"]
+}
