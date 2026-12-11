@@ -35,3 +35,6 @@ JILL1/
 *.png
 /extract/
 .gitnexus
+
+# README screenshots
+!docs/images/*.png
