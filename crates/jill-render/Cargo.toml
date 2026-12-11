@@ -1,0 +1,22 @@
+[package]
+name = "jill-render"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+# Reserved for upcoming vertex/uniform buffer types.
+bytemuck.workspace = true
+jill-core = { path = "../jill-core" }
+jill-data = { path = "../jill-data" }
+thiserror.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+
+[dev-dependencies]
+# Validates present.wgsl in unit tests (same naga wgpu uses).
+naga = { version = "29", features = ["wgsl-in"] }
+# Drives a headless GPU device in the zoom compositor test.
+pollster.workspace = true

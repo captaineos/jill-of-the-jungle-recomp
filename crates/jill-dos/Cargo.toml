@@ -1,0 +1,10 @@
+[package]
+name = "jill-dos"
+description = "Port of the DOS Jill of the Jungle game logic, reconstructed from JILL.EXE, JILL2.EXE and JILL3.EXE."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]

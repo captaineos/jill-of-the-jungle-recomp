@@ -1,0 +1,27 @@
+[package]
+name = "jill-game"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+# Audio mixer and core domain types are wired in upcoming subsystems; kept here to document the runtime graph.
+jill-audio = { path = "../jill-audio" }
+jill-core = { path = "../jill-core" }
+jill-data = { path = "../jill-data" }
+jill-dos = { path = "../jill-dos" }
+jill-render = { path = "../jill-render" }
+dirs.workspace = true
+pollster.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62.2", features = ["Gaming_Input"] }
+
+[dev-dependencies]
+assert2.workspace = true

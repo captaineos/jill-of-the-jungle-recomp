@@ -1,0 +1,19 @@
+[package]
+name = "jill-ui-demo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "jill-ui-demo"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+eframe.workspace = true
+egui.workspace = true
+jill-core = { path = "../../crates/jill-core" }
+jill-data = { path = "../../crates/jill-data" }
+jill-ui = { path = "../../crates/jill-ui" }

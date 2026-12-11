@@ -1,0 +1,14 @@
+[package]
+name = "jill-audio"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+libloading = "0.8.9"
+jill-core = { path = "../jill-core" }
+jill-data = { path = "../jill-data" }
+# Effects and FM music are supplied to rodio as PCM.
+rodio = { version = "0.19", default-features = false }

@@ -1,0 +1,41 @@
+[package]
+name = "jill-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "jill"
+path = "src/main.rs"
+
+[features]
+# Default build includes the full editor suite (CLI tools + GUI viewers).
+# `--no-default-features` builds a slim game-only binary; add `--features editor`
+# for the CLI data tools without the GUI viewers.
+default = ["editor-ui"]
+# CLI editor/data-tool subcommands (`jill <format> extract`, etc.).
+editor = ["dep:jill-export", "dep:image"]
+# GUI viewers (`jill <format> edit|view`); implies `editor`.
+editor-ui = ["editor", "dep:eframe", "dep:egui", "dep:jill-ui"]
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+eframe = { workspace = true, optional = true }
+egui = { workspace = true, optional = true }
+image = { workspace = true, features = ["png"], optional = true }
+jill-audio = { path = "../jill-audio" }
+jill-core = { path = "../jill-core" }
+jill-data = { path = "../jill-data" }
+jill-export = { path = "../jill-export", optional = true }
+jill-ui = { path = "../jill-ui", optional = true }
+jill-game = { path = "../jill-game" }
+jill-render = { path = "../jill-render" }
+png.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+assert2.workspace = true

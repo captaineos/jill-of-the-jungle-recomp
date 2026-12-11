@@ -1,0 +1,14 @@
+[package]
+name = "jill-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+jill-data = { path = "../jill-data" }
+jill-render = { path = "../jill-render" }
